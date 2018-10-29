@@ -1,4 +1,4 @@
-1. .net框架具有两个主要组件CLR（公共语言进行时）和FCL(框架类库)\
+ 1. .net框架具有两个主要组件CLR（公共语言进行时）和FCL(框架类库)\
 2.编译过程：C#编译器→MSIL代码（中间语言代码）→CLR(及时编译器JIT→平台专用语言→代码执行)\
 3.使用泛型：system.collections.generic\
   对文件的基本操作：system.io\
