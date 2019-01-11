@@ -12,5 +12,8 @@
 6.CLR的用途：所有.net程序运行的环境，是所有.net应用程序的编程基础，所有.net受CLR监管和处理，包括进程内的应用程序加载，将IL转换为GG，异 
   常处理，垃圾回收，加载程序集。\
 深入理解C#数据类型\
-1.值类型：在栈上存储真实的值 ，int，都变了，float,boolean,char,byte,long,short,enum（枚举）,struct(结构体)\
+7.值类型：在栈上存储真实的值 ，int，都变了，float,boolean,char,byte,long,short,enum（枚举）,struct(结构体)\
   引用类型：在栈和堆上都开辟空间，int[],class接口(interface)，string\
+8. 变量命名一般用骆驼命名,第一个单词全部小写,其余单词第一个字母大写
+   类命名 全部单词第一个字母大写,
+   接口命名 名字前加大写"I".在全部单词第一个字母大写
